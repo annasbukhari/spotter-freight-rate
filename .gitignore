@@ -1,0 +1,14 @@
+data/
+originals/
+artifacts/model/
+artifacts/experiments/pred__*.csv
+scorer_results/
+validation_predictions.csv
+__pycache__/
+.pytest_cache/
+*.tmp
+.venv/
+/score.py
+/requirements.txt
+/artifacts/
+.env
